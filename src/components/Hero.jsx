@@ -3,100 +3,90 @@ import { motion } from "framer-motion";
 import "./Hero.css";
 
 const pizza = [
-    { 
-        name: "Pepperoni", 
-        img: "/image/pizza1.png",
-        leftImg: "/image/pizza1-1.png",
-        rightImg: "/image/pizza1-2.png",
-        leftStyle: { width: "580px", height: "550px", top: "-30px", left: "-120px", rotate: -15 },
-        rightStyle: { width: "580px", height: "550px", top: "-30px", right: "-100px", rotate: 12 },
-        title: "Classic Pepperoni Pizza",
-        description: "A timeless favorite with crispy pepperoni,  mozzarella, and a rich tomato base. Perfectly baked with a hint of spice and irresistible flavor in every slice.",
-        background: "radial-gradient(circle at center, #00000 0%, #00000 20%, #000000 100%)"
+  { 
+    name: "Pepperoni", 
+    img: process.env.PUBLIC_URL + "/images/pizza1.png",
+    leftImg: process.env.PUBLIC_URL + "/images/pizza1-1.png",
+    rightImg: process.env.PUBLIC_URL + "/images/pizza1-2.png",
+    leftStyle: { width: "580px", height: "550px", top: "-30px", left: "-120px", rotate: "-15deg" },
+    rightStyle: { width: "580px", height: "550px", top: "-30px", right: "-100px", rotate: "12deg" },
+    title: "Classic Pepperoni Pizza",
+    description: "A timeless favorite with crispy pepperoni, mozzarella, and a rich tomato base.",
+    background: "radial-gradient(circle at center, #000 0%, #000 100%)"
+  },
 
-      },
-      
-      { 
-        name: "Spinach", 
-        img: "/image/pizza2.png",
-        leftImg: "/image/pizza2-1.png",
-        rightImg: "/image/pizza2-2.png",
-        title: "Savory Spinach Pizza",
-        leftStyle: { width: "680px", height: "490px", top: "10px", left: "-190px", rotate: -15 },
-        rightStyle: { width: "680px", height: "580px", top: "-60px", right: "-190px", rotate: -120 },
-        description: "Fresh spinach layered over a rich tomato base, topped with creamy mozzarella and herbs for a wholesome, earthy flavor in every bite.",
-        background: "radial-gradient(circle at center, #00000 0%, #00000 20%, #000000 100%)"
+  { 
+    name: "Spinach", 
+    img: process.env.PUBLIC_URL + "/images/pizza2.png",
+    leftImg: process.env.PUBLIC_URL + "/images/pizza2-1.png",
+    rightImg: process.env.PUBLIC_URL + "/images/pizza2-2.png",
+    leftStyle: { width: "680px", height: "490px", top: "10px", left: "-190px", rotate: "-15deg" },
+    rightStyle: { width: "680px", height: "580px", top: "-60px", right: "-190px", rotate: "-12deg" },
+    title: "Savory Spinach Pizza",
+    description: "Fresh spinach layered with creamy mozzarella and herbs.",
+    background: "radial-gradient(circle at center, #000 0%, #000 100%)"
+  },
 
-      },
-      
-      { 
-        name: "Paneer ", 
-        img: "/image/pizza3.png",
-        leftImg: "/image/pizza3-1.png",
-        rightImg: "/image/pizza3-2.png",
-        title: "Paneer Tikka Pizza",
-        leftStyle: { width: "600px", height: "550px", top: "-100px", left: "-100px", rotate: -15 },
-        rightStyle: { width: "600px", height: "520px", top: "-100px", right: "-170px", rotate: 12 },
-        description: "Smoky marinated paneer cubes baked with onions, peppers, and melted cheese on a spiced tomato base. A bold fusion of Indian flavors and classic  goodness.",
-        background: "radial-gradient(circle at center, #00000 0%, #00000 20%, #000000 100%)"
+  { 
+    name: "Paneer", 
+    img: process.env.PUBLIC_URL + "/images/pizza3.png",
+    leftImg: process.env.PUBLIC_URL + "/images/pizza3-1.png",
+    rightImg: process.env.PUBLIC_URL + "/images/pizza3-2.png",
+    leftStyle: { width: "600px", height: "550px", top: "-100px", left: "-100px", rotate: "-15deg" },
+    rightStyle: { width: "600px", height: "520px", top: "-100px", right: "-170px", rotate: "12deg" },
+    title: "Paneer Tikka Pizza",
+    description: "Smoky paneer cubes with spices and cheese.",
+    background: "radial-gradient(circle at center, #000 0%, #000 100%)"
+  },
 
-      },
-      
-      { 
-        name: "Margherita", 
-        img: "/image/pizza4.png",
-        leftImg: "/image/pizza4-1.png",
-        rightImg: "/image/pizza4-2.png",
-        title: "Classic Margherita Pizza",
-        leftStyle: { width: "550px", height: "520px", top: "-80px", left: "-120px", rotate: -15 },
-        rightStyle: { width: "550px", height: "520px", top: "-70px", right: "-90px", rotate: 12 },
-        description: "Fresh mozzarella, vibrant tomato sauce, and aromatic basil on a perfectly baked crust. A timeless classic that captures the essence of Italian pizza.",
-        background: "radial-gradient(circle at center, #00000 0%, #00000 20%, #000000 100%)"
+  { 
+    name: "Margherita", 
+    img: process.env.PUBLIC_URL + "/images/pizza4.png",
+    leftImg: process.env.PUBLIC_URL + "/images/pizza4-1.png",
+    rightImg: process.env.PUBLIC_URL + "/images/pizza4-2.png",
+    leftStyle: { width: "550px", height: "520px", top: "-80px", left: "-120px", rotate: "-15deg" },
+    rightStyle: { width: "550px", height: "520px", top: "-70px", right: "-90px", rotate: "12deg" },
+    title: "Classic Margherita Pizza",
+    description: "Fresh mozzarella, tomato sauce, and basil.",
+    background: "radial-gradient(circle at center, #000 0%, #000 100%)"
+  },
 
-      }
-      
-      ,
-      { 
-        name: "Veggie ", 
-        img: "/image/pizza5.png",
-        leftImg: "/image/pizza5-1.png",
-        rightImg: "/image/pizza5-2.png",
-        title: "Veggie Delight Pizza",
-        leftStyle: { width: "590px", height: "500px", top: "-20px", left: "-120px", rotate: -15 },
-        rightStyle: { width: "590px", height: "500px", top: "-20px", right: "-170px", rotate: 12 },
-        description: "A colorful medley of fresh vegetables layered over a rich tomato base, topped with melted cheese and  herbs. A wholesome, flavorful bite in every slice.",
-        background: "radial-gradient(circle at center, #00000 0%, #00000 20%, #000000 100%)"
+  { 
+    name: "Veggie", 
+    img: process.env.PUBLIC_URL + "/images/pizza5.png",
+    leftImg: process.env.PUBLIC_URL + "/images/pizza5-1.png",
+    rightImg: process.env.PUBLIC_URL + "/images/pizza5-2.png",
+    leftStyle: { width: "590px", height: "500px", top: "-20px", left: "-120px", rotate: "-15deg" },
+    rightStyle: { width: "590px", height: "500px", top: "-20px", right: "-170px", rotate: "12deg" },
+    title: "Veggie Delight Pizza",
+    description: "Fresh vegetables with melted cheese.",
+    background: "radial-gradient(circle at center, #000 0%, #000 100%)"
+  },
 
-      }
-      ,
-      
-      { 
-        name: "BBQ Chicken", 
-        img: "/image/pizza6.png",
-        leftImg: "/image/pizza6-1.png",
-        rightImg: "/image/pizza6-2.png",
-        title: "Smoky BBQ Chicken Pizza",
-        leftStyle: { width: "650px", height: "500px", top: "20px", left: "-160px", rotate: -70 },
-        rightStyle: { width: "650px", height: "500px", top: "20px", right: "-160px", rotate: -22 },
-        description: "Tender BBQ chicken pieces with caramelized onions, melted cheese, and smoky sauce on a perfectly baked crust. A bold, savory pizza with a rich, flavorful bite.",
-        background: "radial-gradient(circle at center, #00000 0%, #00000 20%, #000000 100%)"
+  { 
+    name: "BBQ Chicken", 
+    img: process.env.PUBLIC_URL + "/images/pizza6.png",
+    leftImg: process.env.PUBLIC_URL + "/images/pizza6-1.png",
+    rightImg: process.env.PUBLIC_URL + "/images/pizza6-2.png",
+    leftStyle: { width: "650px", height: "500px", top: "20px", left: "-160px", rotate: "-7deg" },
+    rightStyle: { width: "650px", height: "500px", top: "20px", right: "-160px", rotate: "-22deg" },
+    title: "Smoky BBQ Chicken Pizza",
+    description: "BBQ chicken with smoky sauce and cheese.",
+    background: "radial-gradient(circle at center, #000 0%, #000 100%)"
+  },
 
-      }
-      ,
-      { 
-        name: "Pineapple", 
-        img: "/image/pizza7.png",
-        leftImg: "/image/pizza7-1.png",
-        rightImg: "/image/pizza7-2.png",
-        title: "Hawaiian Pineapple Pizza",
-        leftStyle: { width: "500px", height: "450px", top: "20px", left: "-80px", rotate: -30 },
-        rightStyle: { width: "500px", height: "450px", top: "-20px", right: "-80px", rotate: 12 },
-        description: "Sweet pineapple chunks paired with savory ham, melted cheese, and a rich tomato base. A tropical twist that balances sweetness and flavor in every bite.",
-        background: "radial-gradient(circle at center, #00000 0%, #00000 20%, #000000 100%)"
-
-      }
-      ,
-  ];
+  { 
+    name: "Pineapple", 
+    img: process.env.PUBLIC_URL + "/images/pizza7.png",
+    leftImg: process.env.PUBLIC_URL + "/images/pizza7-1.png",
+    rightImg: process.env.PUBLIC_URL + "/images/pizza7-2.png",
+    leftStyle: { width: "500px", height: "450px", top: "20px", left: "-80px", rotate: "-30deg" },
+    rightStyle: { width: "500px", height: "450px", top: "-20px", right: "-80px", rotate: "12deg" },
+    title: "Hawaiian Pineapple Pizza",
+    description: "Sweet pineapple with savory flavors.",
+    background: "radial-gradient(circle at center, #000 0%, #000 100%)"
+  }
+];
   
   
   
